@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Neha — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="top-nav" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a class="brand" href="#home">Neha Singh</a>
+
+    <button class="nav-toggle" aria-controls="primary-navigation" aria-expanded="false" aria-label="Toggle menu">
+      <span class="hamburger"></span>
+    </button>
+
+    <ul id="primary-navigation" class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="home">
+  <div class="hero-inner">
+    <div class="hero-left">
+      <p class="muted">Hello — I'm Neha</p>
+      <h1 class="title">I build reliable backend systems and APIs</h1>
+      <p class="lead">
+        Java, Spring Boot, MySQL, REST APIs — focused on backend architecture,
+        clean code and performance. MCA student preparing for industry-ready roles.
+      </p>
+
+      <div class="cta-row">
+        <a class="btn primary" href="#projects">See projects</a>
+        <a class="btn" href="#contact">Contact</a>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <!-- PROFILE CARD -->
+      <div class="card profile-card">
+        <div class="profile-image-container">
+          <img src="main.jpeg" alt="Neha Singh" class="profile-image" />
+        </div>
+
+        <div class="card-body">
+          <h3 class="profile-name">Neha Singh</h3>
+          <p class="muted profile-title">• Java Developer</p>
+          <p class="muted profile-subtitle">MCA — 2nd Year Student</p>
+
+          <a href="NehaSinghCV.pdf" target="_blank" class="btn primary profile-btn">
+             Download Resume
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="main-content">
+
+  <!-- Contact (moved up right after hero) -->
+  <section id="contact" class="contact-section">
+    <div class="contact-inner">
+      <div class="contact-card">
+        <h2>Contact</h2>
+        <p class="muted">Want to collaborate or ask about a project? Send me a message — I usually reply within 24 hours.</p>
+
+        <form id="contact-form" action="https://formspree.io/f/yourformid" method="POST" novalidate>
+          <label>
+            <span class="sr-only">Your name</span>
+            <input name="name" id="cf-name" type="text" placeholder="Your name" required />
+          </label>
+
+          <label>
+            <span class="sr-only">Your email</span>
+            <input name="email" id="cf-email" type="email" placeholder="Your email" required />
+          </label>
+
+          <label>
+            <span class="sr-only">Message</span>
+            <textarea name="message" id="cf-message" rows="6" placeholder="Your message" required></textarea>
+          </label>
+
+          <div class="form-row">
+            <button type="submit" class="btn primary">Send message</button>
+            <div id="form-status" class="form-status" aria-live="polite"></div>
+          </div>
+
+          <p class="muted small">Or email me directly: <a href="mailto:singhneha7579@gmail.com">singhneha7579@gmail.com</a></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- About (directly after contact) -->
+  <section id="about" class="about-section">
+    <div class="about-inner">
+      <div class="about-text">
+        <h2>About me</h2>
+        <p class="muted">
+          I'm Neha Singh — an MCA 2nd year student and an aspiring backend developer.
+          I mainly work with Java and I'm learning Spring Boot to build modern backend
+          systems and REST APIs.
+        </p>
+
+        <p>
+          My focus is on writing clean code, understanding backend architecture,
+          handling data efficiently and building secure, scalable server-side
+          applications.
+        </p>
+
+        <p>
+          This portfolio is designed using HTML, CSS and a little JavaScript.
+        </p>
+      </div>
+
+      <aside class="about-facts" aria-label="Quick facts">
+        <div class="fact"><strong>Location</strong><div class="muted">India</div></div>
+        <div class="fact"><strong>Role</strong><div class="muted">Student / Developer</div></div>
+        <div class="fact"><strong>Contact</strong><div class="muted">singhneha7579@gmail.com</div></div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="skills-section">
+    <h2>Skills</h2>
+    <div class="skills-list">
+      <div class="skill">
+        <div class="skill-meta">
+          <div class="skill-name">Java</div>
+        </div>
+        <div class="skill-bar"><div class="skill-fill" data-width="80%" style="width:0"></div></div>
+        <div class="skill-percent">80%</div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-meta"><div class="skill-name">Spring Boot</div></div>
+        <div class="skill-bar"><div class="skill-fill" data-width="60%" style="width:0"></div></div>
+        <div class="skill-percent">60%</div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-meta"><div class="skill-name">MySQL</div></div>
+        <div class="skill-bar"><div class="skill-fill" data-width="70%" style="width:0"></div></div>
+        <div class="skill-percent">70%</div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-meta"><div class="skill-name">REST APIs</div></div>
+        <div class="skill-bar"><div class="skill-fill" data-width="75%" style="width:0"></div></div>
+        <div class="skill-percent">75%</div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-meta"><div class="skill-name">HTML / CSS</div></div>
+        <div class="skill-bar"><div class="skill-fill" data-width="50%" style="width:0"></div></div>
+        <div class="skill-percent">50%</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="projects-section">
+    <div class="projects-inner">
+      <h2>Projects</h2>
+      <p class="muted">Small, focused projects that show my skills. Click a card to view details.</p>
+
+      <div class="projects-grid">
+        <button class="project-card" data-id="1" aria-haspopup="dialog">
+          <div class="project-thumb">P1</div>
+          <div class="project-info">
+            <h3>AI Hindu Ritual Recommendation System</h3>
+            <p class="muted">Spring Boot + Groq API based spiritual chatbot with Panchang data and ritual recommendations.</p>
+          </div>
+        </button>
+
+        <button class="project-card" data-id="2" aria-haspopup="dialog">
+          <div class="project-thumb">P2</div>
+          <div class="project-info">
+            <h3>PawSOS (demo)</h3>
+            <p class="muted">Backend + frontend demo for volunteer alerts (idea/prototype).</p>
+          </div>
+        </button>
+
+        <button class="project-card" data-id="3" aria-haspopup="dialog">
+          <div class="project-thumb">P3</div>
+          <div class="project-info">
+            <h3>MentorConnect – Mentor Directory Website</h3>
+            <p class="muted">Multi-page frontend website to connect students with tech mentors across DSA, Data Science and Full Stack domains.</p>
+          </div>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects modal -->
+  <div id="project-modal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" style="display:none;">
+    <div class="modal">
+      <button id="modal-close" class="close" aria-label="Close">✕</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+</main>
+
+<footer class="footer">Made with ❤️</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

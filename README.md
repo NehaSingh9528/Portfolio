@@ -21,4 +21,3 @@ A fully responsive personal portfolio website built from scratch to showcase my 
 - Skills
 - Projects
 - Contact
-- 
